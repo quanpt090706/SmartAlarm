@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- CameraX exposes ImageProxy.image as an experimental API; the scanner consumes it
+         immediately and closes the proxy in the ML Kit completion listener. -->
+    <issue id="UnsafeOptInUsageError">
+        <option name="opt-in" value="androidx.camera.core.ExperimentalGetImage" />
+    </issue>
+</lint>
